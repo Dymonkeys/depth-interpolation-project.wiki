@@ -1,6 +1,4 @@
-Below is the original project proposal:
-
-interpolating Depth Information from Monocular Images
+Interpolating Depth Information from Monocular Images
 
 Group Members:
 David Neufeld
